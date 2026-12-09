@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0164-maximum-gap](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0164-maximum-gap) |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0217-contains-duplicate) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
@@ -518,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0343-integer-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0343-integer-break) |
 | [0410-split-array-largest-sum](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0410-split-array-largest-sum) |
@@ -727,6 +731,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 | [0386-lexicographical-numbers](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0386-lexicographical-numbers) |
 ## Radix Sort
 |  |
@@ -766,6 +771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 ## Ordered Set
 |  |
 | ------- |
@@ -834,4 +840,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/1201-ugly-number-iii) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/AAYU688AAYU/Leetcode-DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
