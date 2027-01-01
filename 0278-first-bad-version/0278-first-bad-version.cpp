@@ -8,7 +8,7 @@ public:
         int i = 1; 
         while(i < n){
             int mid = i + (n - i) / 2;
-            if(isBadVersion(mid) == true){
+            if(isBadVersion(mid)){
                 n = mid;
                 res = mid;
             }else{
